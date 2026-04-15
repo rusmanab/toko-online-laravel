@@ -1,5 +1,155 @@
 @extends('layouts.frontend.app')
 @section('content')
+<div class="content">
+    <div class="subcontent">
+        <div class="title-head">
+            <a href="#" class="title-head-link"><h1>Kategori Produk</h1></a>
+        </div>
+        <div class="sub-title-head">
+            Produk Modern Premium & Japandi model terbaik harga terjangkau.
+        </div>
+        <div class="category-product">
+            <div class="list-category">
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v7/SofaSofabed2.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Sofa & Sofabed
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v7/MejaTamuSamping2.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Meja Tamu & Samping
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v7/MejaTVCredenza2.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Meja TV & Credenza
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v6/Tekstil.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Tekstil: Cushion, Karpet
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="list-category">
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v6/MejaKerja.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Meja Kerja
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v7/KursiKantor2.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Kursi Kantor
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v6/RakBuku.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Rak & Penyimpanan
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                <div class="category-content">
+                    <a>
+                        <div class="category-product-item">
+                            <div class="category-product-image">
+                                <img src="https://media.dekoruma.com/facet/category/v6/LemariLaci.png?auto=webp&dpr=1&fit=crop&height=44&optimize=medium&quality=60&width=44" alt="">
+                            </div>
+                            <div class="category-product-name">
+                                Lemari Laci
+                            </div>
+                        </div>
+                    </a>
+                </div>
+                
+            </div>
+            
+        </div>
+    </div>
+    <div class="subcontent mt-16">
+        <div class="title-head">
+            <a href="#" class="title-head-link"><h1>Brand Eksklusif Dekoruma</h1></a>
+        </div>
+        <div class="sub-title-head">
+            Lengkapi kebutuhan hunianmu dengan berbagai pilihan furnitur dan aksesoris bergaya Japandi dari Brand Eksklusif Dekoruma
+        </div>
+        <div class="brand-product">
+           <div class="list-brand">
+                <div class="css-1dbjc4n">
+                    <div class=" brand-img">
+                        <div class="css-1dbjc4n div-img" style="background-image: url('https://media.dekoruma.com/homepage/brands/Tenzo-Living.jpg?dpr=1&fit=crop&height=250&optimize=medium&quality=60&width=250');">
+zxczxc
+                        </div>
+                    </div>
+                    
+                </div> 
+                <div class="css-1dbjc4n">
+                    <div class=" brand-img">
+                        <div class="css-1dbjc4n div-img" style="background-image: url('https://media.dekoruma.com/homepage/brands/Tenzo-Living.jpg?dpr=1&fit=crop&height=250&optimize=medium&quality=60&width=250');">
+zxczxc
+                        </div>
+                    </div>
+                    
+                </div> 
+                <div class="css-1dbjc4n">
+                    <div class=" brand-img">
+                        <div class="div-img" style="background-image: url('https://media.dekoruma.com/homepage/brands/Tenzo-Living.jpg?dpr=1&fit=crop&height=250&optimize=medium&quality=60&width=250');">
+zxczxc
+                        </div>
+                    </div>
+                    
+                </div> 
+           </div>
+        </div>
+    </div>
+</div>
 <div class="css-1dbjc4n">
     <div class="css-1dbjc4n r-qn3fzs r-puj83k r-11g3r6m r-95jzfe">
         <div class="css-1dbjc4n r-18u37iz r-1w6e6rj r-1wzrnnt">

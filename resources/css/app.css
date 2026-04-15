@@ -9,7 +9,130 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+/* Reset */
+h1 {
+  display: block;           /* biarkan atau ubah sesuai kebutuhan */
+  font-size: inherit;       /* reset dari 2em */
+  margin-block-start: 0;    /* reset dari 0.67em */
+  margin-block-end: 0;      /* reset dari 0.67em */
+  margin-inline-start: 0;   /* sudah 0px, tapi eksplisit */
+  margin-inline-end: 0;     /* sudah 0px, tapi eksplisit */
+  font-weight: inherit;     /* reset dari bold */
+  unicode-bidi: isolate;    /* biarkan atau reset ke normal */
+}
 
+/* Global */
+
+body{
+    margin: 0px;
+    color: #333;
+    line-height: 1.4;
+}
+
+.content{
+    padding: 16px 24px 24px 24px;
+}
+.subcontent{
+    margin: 8px 0px ;
+}
+.title-head{
+    margin: 12px 0px 8px 0px;
+}
+
+
+.title-head-link{
+    background: transparent;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+    border: 0;
+}
+.title-head-link h1{
+    line-height: 32px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.sub-title-head{
+    margin: -4px 0px 10px 0px;
+    line-height: 22px;
+    letter-spacing: 0.3px;
+    font-weight: 300;
+    font-size: 17px;
+    color: rgba(72, 72, 72, 1.00);
+    font-family: Circular,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,sans-serif;
+}
+
+.list-category{
+    display: flex;
+    flex-direction: row;
+}
+
+.category-content{
+    margin-left: 0px;
+    width: 25%;
+}
+.category-product-item{
+    justify-content: flex-start;
+    display: flex;
+    flex-direction: row;
+    -webkit-align-items: center;
+    -webkit-box-align: center;
+    align-items: center;
+}
+.category-product-image{
+    height: 44px;
+    width: 44px;
+    margin: 4px;
+    flex-basis: auto;
+    overflow-x: hidden;
+    overflow-y: hidden;
+}
+
+.category-product-name{
+    color: rgb(51, 77, 78);
+    margin-left: 4px;
+    line-height: 24px;
+    font-size: 17px;
+    font-family: Circular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica Neue, sans-serif;
+}
+
+.mt-16{
+    margin-top: 16px;
+}
+
+.brand-product{
+    margin: 16px -24px 24px 0px;
+}
+
+/* Wrapper utama */
+.brand-product {
+  width: 100%;
+  padding: 16px;
+}
+
+/* Container list brand - flex row */
+.list-brand {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+/* Wrapper image */
+.brand-img {
+  width: 100%;
+  flex: 1;
+}
+
+/* Div image background */
+.div-img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 8px; /* opsional, biar ada rounded */
+}
 
 .css-1dbjc4n {
     -ms-flex-align: stretch;
